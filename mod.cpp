@@ -1,11 +1,11 @@
 name = "@23rd CTF Operation Utilities";
-author = "Underwater Assassin (Robnew)";
+author = "Robnew (23rd_Logo.pbo: Veskar, Asthma, Cactus, Sqeed)";
 logo = "logo.paa";
 logoOver = "logoOver.paa";
 logoSmall = "logoSmall.paa";
 picture = "logo.paa";
 tooltip = "23rd CTF Operation Utilities";
-tooltipOwned = "A compilation of QOL mods for use within the 23rd CTF.";
+tooltipOwned = "A compilation of QOL and internal mods for use within the 23rd CTF.";
 actionName = "Github";
 action = "https://github.com/Robnewww/-23rd-CTF-Operation-Utilities";
 overview = "A compilation of QOL mods for use within the 23rd CTF.";
